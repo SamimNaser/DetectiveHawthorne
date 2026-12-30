@@ -93,3 +93,4 @@ The application was iteratively refined through prompt engineering, UI/UX design
    ```bash
    npm run dev
    ```
+
