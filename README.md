@@ -27,14 +27,6 @@ A premium AI-powered cyber forensics web application where every technical quest
 - Responsive UI
 - Gemini Integration
 
-## Tech Stack
-
-- React
-- TypeScript
-- Tailwind CSS
-- Google Gemini API
-- Google AI Studio
-
 ## Project Highlights
 
 - Designed and iteratively refined using Google Stitch and Google AI Studio.
